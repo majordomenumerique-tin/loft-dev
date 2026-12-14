@@ -17,7 +17,7 @@
 <p id="c" style="padding:24px;color:#162E36">Chargement de l'application de test…</p>
 <script>
 var EXEC='https://script.google.com/macros/s/AKfycbyvbtRuSEio0-bI7PV4ISyc2CRSsGd0xdlI9BubkvGmqS9g3adzw7agu-KEStQ0qMtF/exec';
-var PWA='<meta name="theme-color" content="#DD4814"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Loft TEST"><meta name="robots" content="noindex,nofollow">';
+var PWA='<style>html,body{height:auto!important;overflow:auto!important}.wrap{height:auto!important;overflow:visible!important}</style><meta name="theme-color" content="#DD4814"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Loft TEST"><meta name="robots" content="noindex,nofollow">';
 var BANDEAU='<div id="dev-bandeau" style="position:sticky;top:0;z-index:9999;margin:-12px -12px 10px;background:#DD4814;color:#fff;text-align:center;font:700 13px/1.2 Arial,sans-serif;letter-spacing:.06em;padding:6px 8px">VERSION DE TEST – données de test, ne pas utiliser en boutique</div>';
 fetch(EXEC+'?brut=1',{credentials:'omit'})
  .then(function(r){return r.text()})
