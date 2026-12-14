@@ -1,0 +1,30 @@
+{
+  "name": "Le Loft – Stock (TEST)",
+  "short_name": "Loft TEST",
+  "description": "Instance de test – ne pas diffuser",
+  "lang": "fr",
+  "start_url": "./?source=app",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#162E36",
+  "theme_color": "#DD4814",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
